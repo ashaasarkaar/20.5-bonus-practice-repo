@@ -5,7 +5,12 @@ const person = {
     favouriteFood: ["monda", "cha", "Kachchi", "rosomalai"],
     // car: ysl(heel1, heel2),
     son: {name: "shobdo", age: 2, skinColor: "white"},
+    daughter: "Amraa",
+    "dream": "Pregnency",
 }
-console.log(person.son);
-console.log(typeof(person.son));
-console.log(person["son"]);
+// const objectProperty = daughter;
+console.log(person["dream"]);
+
+// console.log(person.son);
+// console.log(typeof(person.son));
+// console.log(person["son"]);
